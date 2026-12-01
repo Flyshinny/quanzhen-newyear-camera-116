@@ -1,0 +1,338 @@
+<meta charset="utf-8">
+<title>新春團拜直播器材採購案</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="116 年新春團拜直播 攝影器材採購案">
+<meta property="og:description" content="全真影音組：相機 3 台、鏡頭 3 支、腳架 3 支，為什麼要買？">
+<meta property="og:image" content="https://flyshinny.github.io/quanzhen-newyear-camera-116/cover.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap">
+<style>
+/* 版面：一欄式長頁，大字給長輩讀；前半圖解、後半報價單（列印時報價單另起一頁） */
+:root{
+  --bg:#fcfaf6; --paper:#ffffff; --fg:#2a211c; --muted:#6b5d54;
+  --red:#a3241d; --red-soft:#f6e3df; --gold:#9a6b14; --gold-soft:#f4ead3;
+  --green:#2f7a45; --green-soft:#e2f1e6; --line:#e3d9cf; --grey:#a99d94;
+  --stage:#c9a24a; --seat:#efe6dc;
+  --display:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --body:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1d1714; --paper:#272019; --fg:#f3ebe3; --muted:#bfb1a6;
+  --red:#ef7c6e; --red-soft:#47211c; --gold:#e3b75a; --gold-soft:#3b2f18;
+  --green:#7fcf95; --green-soft:#1d3a26; --line:#43372f; --grey:#857a72;
+  --stage:#a98636; --seat:#3a3029; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1d1714; --paper:#272019; --fg:#f3ebe3; --muted:#bfb1a6;
+  --red:#ef7c6e; --red-soft:#47211c; --gold:#e3b75a; --gold-soft:#3b2f18;
+  --green:#7fcf95; --green-soft:#1d3a26; --line:#43372f; --grey:#857a72;
+  --stage:#a98636; --seat:#3a3029; color-scheme:dark}
+
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:20px;line-height:1.75;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 64px}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:44px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.35}
+h1{font-size:2.1em;color:var(--red)}
+h2{font-size:1.5em;display:flex;gap:.5em;align-items:baseline}
+h2 .q{font-family:var(--body);font-size:.6em;font-weight:900;color:#fff;background:var(--red);border-radius:6px;padding:.1em .45em;flex:none}
+p{margin:0}
+.muted{color:var(--muted)}
+section{display:flex;flex-direction:column;gap:18px}
+.head{border-bottom:4px double var(--red);padding-bottom:18px;display:flex;flex-direction:column;gap:8px}
+.head .meta{font-size:.85em;color:var(--muted);letter-spacing:.04em}
+.big{font-size:1.25em;font-weight:700}
+.hl{color:var(--red);font-weight:900}
+
+.summary{background:var(--red-soft);border-radius:14px;padding:22px 24px;display:flex;flex-direction:column;gap:10px}
+.summary .money{font-family:var(--display);font-size:2em;color:var(--red);font-weight:900;font-variant-numeric:tabular-nums}
+
+.diagram{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px}
+.diagram svg{display:block;width:100%;min-width:560px;height:auto}
+svg text{font-family:var(--body)}
+
+.cams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cam{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;gap:14px;align-items:flex-start}
+.cam .no{flex:none;width:2.1em;height:2.1em;border-radius:50%;background:var(--red);color:#fff;font-weight:900;display:grid;place-items:center;font-size:1.1em}
+.cam b{display:block;font-size:1.05em}
+.cam span{font-size:.88em;color:var(--muted);line-height:1.55;display:block}
+
+.slots{display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));gap:10px;align-items:center}
+.slots .lab{font-weight:700;font-size:.9em;white-space:nowrap}
+.slot{border-radius:10px;padding:10px 6px;text-align:center;font-size:.82em;line-height:1.4;font-weight:700}
+.own{background:var(--green-soft);color:var(--green);border:2px solid var(--green)}
+.borrow{background:var(--gold-soft);color:var(--gold);border:2px dashed var(--gold)}
+.empty{background:var(--red-soft);color:var(--red);border:2px dashed var(--red)}
+.slot .ic{font-size:1.5em;display:block}
+
+.plea{border-left:6px solid var(--red);background:var(--paper);padding:16px 20px;display:flex;flex-direction:column;gap:8px}
+.reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.reason{background:var(--paper);border-top:5px solid var(--gold);border-radius:4px 4px 12px 12px;padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:0 1px 0 var(--line)}
+.reason svg{width:64px;height:64px}
+.reason b{font-size:1.08em}
+.reason p{font-size:.9em;color:var(--muted);line-height:1.6}
+
+.lenses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.lens{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.lens svg{width:100%;height:auto;max-width:220px}
+.lens .tag{font-size:.75em;font-weight:900;color:var(--gold);letter-spacing:.06em}
+.lens b{font-size:1.1em}
+.lens p{font-size:.88em;color:var(--muted);line-height:1.6}
+
+.tripod{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px}
+.tripod svg{width:100%;height:auto}
+.tripod ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px}
+
+.benefit{display:flex;flex-direction:column;gap:10px;background:var(--green-soft);border-radius:14px;padding:20px 24px}
+.benefit ul{margin:0;padding-left:1.1em}
+
+/* 報價單 */
+.quote{background:var(--paper);border:2px solid var(--fg);padding:28px 26px;display:flex;flex-direction:column;gap:16px;font-size:.85em}
+.quote h2{justify-content:center;font-size:1.7em;letter-spacing:.3em}
+.qmeta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:620px}
+th,td{border:1px solid var(--fg);padding:8px 10px;vertical-align:top;line-height:1.5}
+th{background:var(--gold-soft);font-weight:700;white-space:nowrap}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.c{text-align:center}
+td small{display:block;color:var(--muted);font-size:.85em}
+tr.sub td{background:var(--bg)}
+tr.total td{font-weight:900;font-size:1.15em;background:var(--red-soft)}
+.notes{font-size:.92em;color:var(--muted)}
+.notes ol{margin:4px 0 0;padding-left:1.3em}
+.sign{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
+.sign div{border-top:1px solid var(--fg);padding-top:6px;text-align:center;min-height:64px}
+
+@media (max-width:640px){
+  body{font-size:18px}
+  .cams,.reasons,.lenses{grid-template-columns:minmax(0,1fr)}
+  .tripod{grid-template-columns:1fr}
+  .tripod svg{max-width:140px}
+  .slots{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .slots .lab{grid-column:1/-1}
+  .sign,.qmeta{grid-template-columns:1fr}
+}
+@media print{
+  :root{--bg:#fff;--paper:#fff;color-scheme:light}
+  body{font-size:15px;padding:0}
+  .wrap{gap:22px}
+  .pb{break-before:page}
+  .diagram,.cams,.slots,.reasons,.lenses,.tripod,.benefit,.quote,h2{break-inside:avoid}
+  h2{break-after:avoid}
+  .diagram svg{min-width:0}
+  .tbl{overflow:visible} table{min-width:0}
+  .quote{font-size:.8em;padding:20px 22px;gap:12px}
+  th,td{padding:5px 8px}
+  .sign div{min-height:48px}
+  .keep{break-inside:avoid}
+}
+@page{size:A4;margin:14mm 14mm}
+</style>
+
+<div class="wrap">
+
+<header class="head">
+  <div class="meta">全真影音組　採購申請說明　·　中華民國 115 年 12 月 1 日</div>
+  <h1>116 年新春團拜直播<br>攝影器材採購案</h1>
+  <p class="muted">地點：忠恕道院 8 樓國際會議廳</p>
+</header>
+
+<section class="summary">
+  <p class="big">一句話說明：</p>
+  <p>新春團拜直播要用 <span class="hl">4 台相機</span>，影音組現在<span class="hl">只有 1 台</span>。<br>
+  缺的 3 台，多年來都是我拿個人器材補上；<span class="hl">我年底要失業了，之後再也無法支援</span>。</p>
+  <p>所以要請購：<b>相機 3 台、鏡頭 3 支、腳架 3 支</b></p>
+  <p>預估金額約 <span class="money">43 萬 4 千元</span></p>
+</section>
+
+<section>
+  <h2><span class="q">一</span>四台相機放在哪裡？</h2>
+  <p>就像請 4 位記者，各站一個位置，大家看到的角度都不一樣，直播時再挑最好看的畫面播出去。</p>
+  <div class="diagram" role="img" aria-label="八樓國際會議廳俯視圖，標出四台相機位置">
+    <svg viewBox="0 0 640 430" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--red)"/></marker>
+      </defs>
+      <!-- 舞台 -->
+      <rect x="150" y="14" width="340" height="56" rx="8" fill="var(--stage)"/>
+      <text x="320" y="50" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">舞　台</text>
+      <!-- 座位區（左、中左、中右、右） -->
+      <g fill="var(--seat)" stroke="var(--line)">
+        <rect x="40"  y="110" width="120" height="120" rx="6"/>
+        <rect x="190" y="110" width="120" height="120" rx="6"/>
+        <rect x="330" y="110" width="120" height="120" rx="6"/>
+        <rect x="480" y="110" width="120" height="120" rx="6"/>
+        <rect x="40"  y="268" width="120" height="140" rx="6"/>
+        <rect x="190" y="268" width="120" height="140" rx="6"/>
+        <rect x="330" y="268" width="120" height="140" rx="6"/>
+        <rect x="480" y="268" width="120" height="140" rx="6"/>
+      </g>
+      <text x="320" y="420" text-anchor="middle" font-size="13" fill="var(--muted)">中央走道</text>
+      <text x="628" y="254" text-anchor="end" font-size="13" fill="var(--muted)">↔ 橫向走道（第 14、15 排之間）</text>
+      <!-- 視線 -->
+      <g stroke="var(--red)" stroke-width="2.5" stroke-dasharray="6 5" fill="none" marker-end="url(#ar)" opacity=".85">
+        <line x1="306" y1="236" x2="300" y2="80"/>
+        <line x1="336" y1="236" x2="340" y2="80"/>
+        <line x1="70"  y1="236" x2="190" y2="80"/>
+        <line x1="64"  y1="98"  x2="170" y2="60"/>
+        <line x1="64"  y1="98"  x2="150" y2="150" opacity=".6"/>
+      </g>
+      <!-- 相機 -->
+      <g font-weight="900" font-size="18" text-anchor="middle">
+        <circle cx="306" cy="248" r="17" fill="var(--red)"/><text x="306" y="254" fill="#fff">1</text>
+        <circle cx="338" cy="248" r="17" fill="var(--red)"/><text x="338" y="254" fill="#fff">2</text>
+        <circle cx="60"  cy="248" r="17" fill="var(--red)"/><text x="60"  y="254" fill="#fff">3</text>
+        <circle cx="52"  cy="96"  r="17" fill="var(--red)"/><text x="52"  y="102" fill="#fff">4</text>
+      </g>
+      <g font-size="14" font-weight="700" fill="var(--fg)">
+        <text x="338" y="298">1 主畫面（全景）</text>
+        <text x="338" y="320">2 中央特寫</text>
+        <text x="84"  y="290" font-size="13">3 左邊走道</text>
+        <text x="14"  y="70" font-size="13">4 舞台下左側</text>
+      </g>
+    </svg>
+  </div>
+  <div class="cams">
+    <div class="cam"><div class="no">1</div><div><b>中央・主畫面</b><span>拍整個舞台，大家看到的「大畫面」。</span></div></div>
+    <div class="cam"><div class="no">2</div><div><b>中央・特寫</b><span>把講話的人拉近，看清楚臉和表情。</span></div></div>
+    <div class="cam"><div class="no">3</div><div><b>左邊走道</b><span>拍操持人員，或從側面拍舞台。</span></div></div>
+    <div class="cam"><div class="no">4</div><div><b>舞台下左側</b><span>近距離拍台上，也拍到座位區的道親。</span></div></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="q">二</span>為什麼現在一定要買？</h2>
+  <div class="slots" aria-label="四個相機位置的來源比較">
+    <div class="lab">以前</div>
+    <div class="slot own"><span class="ic">●</span>影音組自己的</div>
+    <div class="slot borrow"><span class="ic">◐</span>我的個人器材</div>
+    <div class="slot borrow"><span class="ic">◐</span>我的個人器材</div>
+    <div class="slot borrow"><span class="ic">◐</span>我的個人器材</div>
+    <div class="lab">明年</div>
+    <div class="slot own"><span class="ic">●</span>影音組自己的</div>
+    <div class="slot empty"><span class="ic">✕</span>沒有相機</div>
+    <div class="slot empty"><span class="ic">✕</span>沒有相機</div>
+    <div class="slot empty"><span class="ic">✕</span>沒有相機</div>
+  </div>
+  <p>過去這幾年，每一場直播能有好幾個畫面，是因為<b>我一直把自己的相機帶來給影音組用</b>。</p>
+  <div class="plea">
+    <p class="big">我年底就要失業了。</p>
+    <p>失業以後，我沒有自己的相機可以再支援影音組。<br>
+    說實在的，<span class="hl">靠個人設備撐影音組，已經撐太久了</span>。<br>
+    道院的直播，應該要有道院自己的器材。</p>
+  </div>
+  <p>如果這次不買，新春團拜只剩 1 台相機，<b>從頭到尾只有一個畫面</b>，看直播的道親看不清楚台上的人。</p>
+</section>
+
+<section>
+  <h2><span class="q">三</span>為什麼 4 台要買一模一樣的？</h2>
+  <div class="reasons">
+    <div class="reason">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="14" width="26" height="20" rx="3" fill="var(--gold)"/><rect x="34" y="14" width="26" height="20" rx="3" fill="var(--gold)"/><rect x="4" y="38" width="26" height="20" rx="3" fill="var(--gold)"/><rect x="34" y="38" width="26" height="20" rx="3" fill="var(--gold)"/></svg>
+      <b>顏色一樣</b>
+      <p>不同牌子的相機，拍出來膚色會不一樣。畫面一切換，臉一下紅一下黃，很不好看。</p>
+    </div>
+    <div class="reason">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="20" cy="32" r="14" fill="none" stroke="var(--gold)" stroke-width="5"/><circle cx="44" cy="32" r="14" fill="none" stroke="var(--gold)" stroke-width="5"/></svg>
+      <b>操作一樣</b>
+      <p>按鈕位置都相同，志工學會一台就會四台，臨時換人也不怕。</p>
+    </div>
+    <div class="reason">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="20" width="18" height="30" rx="3" fill="var(--gold)"/><rect x="15" y="15" width="8" height="6" fill="var(--gold)"/><rect x="36" y="20" width="18" height="30" rx="3" fill="var(--gold)"/><rect x="41" y="15" width="8" height="6" fill="var(--gold)"/></svg>
+      <b>電池零件通用</b>
+      <p>電池、記憶卡、充電器都能互相借用；一台壞了，其他台馬上補上。</p>
+    </div>
+  </div>
+  <p class="muted">影音組原本那台就是 Canon R6 Mark II，所以再買 3 台同型號，湊成一整套。</p>
+</section>
+
+<section class="keep">
+  <h2><span class="q">四</span>鏡頭像相機的「眼睛」</h2>
+  <p>相機放的位置遠近不同，就要配不同的眼睛。三支鏡頭各有用處，不能互相取代。</p>
+  <div class="lenses">
+    <div class="lens">
+      <svg viewBox="0 0 220 110" aria-hidden="true"><rect x="1" y="1" width="218" height="108" rx="8" fill="var(--seat)"/><rect x="20" y="16" width="180" height="22" rx="4" fill="var(--stage)"/><g fill="var(--grey)"><circle cx="50" cy="60" r="7"/><circle cx="80" cy="60" r="7"/><circle cx="110" cy="60" r="7"/><circle cx="140" cy="60" r="7"/><circle cx="170" cy="60" r="7"/><circle cx="35" cy="88" r="7"/><circle cx="65" cy="88" r="7"/><circle cx="95" cy="88" r="7"/><circle cx="125" cy="88" r="7"/><circle cx="155" cy="88" r="7"/><circle cx="185" cy="88" r="7"/></g></svg>
+      <span class="tag">廣角　15-35mm</span>
+      <b>看得「寬」</b>
+      <p>站得很近也能拍進整個舞台和座位。給 4 號機（舞台下左側）。</p>
+    </div>
+    <div class="lens">
+      <svg viewBox="0 0 220 110" aria-hidden="true"><rect x="1" y="1" width="218" height="108" rx="8" fill="var(--seat)"/><rect x="1" y="1" width="218" height="40" fill="var(--stage)"/><g fill="var(--grey)"><circle cx="70" cy="60" r="16"/><rect x="50" y="76" width="40" height="34" rx="10"/><circle cx="150" cy="60" r="16"/><rect x="130" y="76" width="40" height="34" rx="10"/></g></svg>
+      <span class="tag">標準　24-70mm</span>
+      <b>看得「剛剛好」</b>
+      <p>拍人的半身、動作，最常用。給 3 號機（左邊走道）。</p>
+    </div>
+    <div class="lens">
+      <svg viewBox="0 0 220 110" aria-hidden="true"><rect x="1" y="1" width="218" height="108" rx="8" fill="var(--stage)"/><g fill="var(--grey)"><circle cx="110" cy="48" r="30"/><rect x="62" y="80" width="96" height="40" rx="24"/></g><g fill="var(--fg)"><circle cx="99" cy="44" r="3.5"/><circle cx="121" cy="44" r="3.5"/></g><path d="M100 60 Q110 67 120 60" stroke="var(--fg)" stroke-width="3" fill="none"/></svg>
+      <span class="tag">望遠　70-200mm</span>
+      <b>看得「遠又清楚」</b>
+      <p>從會場中間拍到台上講話的人的臉。給 2 號機（中央特寫）。</p>
+    </div>
+  </div>
+  <p class="muted">三支都是「F2.8」等級：會場燈光偏暗時，畫面還是亮、還是清楚。1 號機沿用影音組原有的鏡頭。</p>
+</section>
+
+<section>
+  <h2><span class="q">五</span>為什麼也要買腳架？</h2>
+  <div class="tripod">
+    <svg viewBox="0 0 150 190" aria-hidden="true">
+      <rect x="40" y="12" width="70" height="40" rx="6" fill="var(--fg)"/><circle cx="75" cy="32" r="14" fill="var(--bg)"/><circle cx="75" cy="32" r="8" fill="var(--fg)"/>
+      <rect x="62" y="54" width="26" height="16" rx="3" fill="var(--gold)"/><rect x="88" y="58" width="52" height="7" rx="3" fill="var(--gold)"/>
+      <g stroke="var(--muted)" stroke-width="7" stroke-linecap="round"><line x1="75" y1="72" x2="22" y2="182"/><line x1="75" y1="72" x2="128" y2="182"/><line x1="75" y1="72" x2="75" y2="184"/></g>
+    </svg>
+    <ul>
+      <li>團拜直播要拍 <b>2～3 個小時</b>，用手拿一定會晃、會累。</li>
+      <li>腳架的頭是「<b>油壓雲台</b>」，轉動鏡頭時又慢又順，畫面不會一跳一跳。</li>
+      <li>影音組原有 1 支，再買 3 支，4 台相機各有一支。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="benefit">
+  <h2 style="font-size:1.3em">這不只是一次團拜用</h2>
+  <ul>
+    <li>每年新春團拜、法會、青年大會師、各項活動直播與紀錄，都用得到。</li>
+    <li>相機與鏡頭耐用，好好保養可以用 <b>5 年以上</b>。</li>
+    <li>器材是道院自己的，不必再靠個人設備，誰來接手影音組都能用、都能練習。</li>
+  </ul>
+</section>
+
+<section class="quote pb">
+  <h2>報價單</h2>
+  <div class="qmeta">
+    <div>申請單位：全真影音組</div>
+    <div>日　　期：115 年 12 月 1 日</div>
+    <div>案　　名：116 年新春團拜直播攝影器材</div>
+    <div>使用地點：忠恕道院 8 樓國際會議廳</div>
+  </div>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>項次</th><th>品名／規格</th><th>數量</th><th>單價（元）</th><th>小計（元）</th><th>用途</th></tr></thead>
+    <tbody>
+      <tr><td class="c">1</td><td>Canon EOS R6 Mark II 單機身<small>台灣佳能公司貨，含原廠電池、充電器（※預估價，待廠商報價）</small></td><td class="c">3 台</td><td class="n">57,000</td><td class="n">171,000</td><td>2、3、4 號機（與原有 1 台同型號）</td></tr>
+      <tr><td class="c">2</td><td>Canon RF 15-35mm F2.8L IS USM<small>廣角變焦鏡頭（正成報價，未稅）</small></td><td class="c">1 支</td><td class="n">49,800</td><td class="n">49,800</td><td>4 號機・舞台下左側</td></tr>
+      <tr><td class="c">3</td><td>Canon RF 24-70mm F2.8L IS USM<small>標準變焦鏡頭（正成報價，未稅）</small></td><td class="c">1 支</td><td class="n">62,800</td><td class="n">62,800</td><td>3 號機・左邊走道</td></tr>
+      <tr><td class="c">4</td><td>Canon RF 70-200mm F2.8L IS USM Z（黑）<small>望遠變焦鏡頭（正成報價，未稅）</small></td><td class="c">1 支</td><td class="n">86,800</td><td class="n">86,800</td><td>2 號機・中央特寫</td></tr>
+      <tr><td class="c">5</td><td>營業稅 5%<small>第 2～4 項正成報價之稅額</small></td><td class="c">—</td><td class="n">—</td><td class="n">9,970</td><td></td></tr>
+      <tr><td class="c">6</td><td>油壓雲台錄影腳架套組<small>承重 5 kg 以上，雙管腳架＋油壓雲台（如 Manfrotto 502 系列同級品）（※預估價，待廠商報價）</small></td><td class="c">3 支</td><td class="n">18,000</td><td class="n">54,000</td><td>2、3、4 號機</td></tr>
+      <tr class="total"><td colspan="4" style="text-align:right">總　計（新臺幣，含稅）</td><td class="n">434,370</td><td>肆拾參萬肆仟參佰柒拾元整</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="notes">
+    <b>備註</b>
+    <ol>
+      <li>鏡頭三支依正成貿易股份有限公司 115 年 11 月 30 日報價單（未稅，另加 5% 營業稅），<b>報價有效期限至 115 年 12 月 15 日</b>，請於期限前核定。</li>
+      <li>R6 Mark II 機身與腳架為台灣通路公司貨參考價（含稅），尚待廠商正式報價。</li>
+      <li>請指定「台灣佳能公司貨」，享原廠保固，勿購平行輸入品。</li>
+      <li>直播時間長，建議另評估：相機持續供電配件、記憶卡、HDMI 訊號線（未列入本次金額）。</li>
+      <li>需於 116 年新春團拜前到貨，預留至少 2 週讓志工熟悉與彩排。</li>
+    </ol>
+  </div>
+  <div class="sign">
+    <div>申請人</div><div>單位負責人</div><div>核准</div>
+  </div>
+</section>
+
+</div>
